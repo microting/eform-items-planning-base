@@ -16,6 +16,7 @@ jobs:
       contents: read
     steps:
     - uses: actions/checkout@v4
+      timeout-minutes: 5
     - name: Start MariaDB
       run: |
         docker pull mariadb:latest
