@@ -2,7 +2,7 @@
 
     <PropertyGroup>
         <TargetFramework>net11.0</TargetFramework>
-        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageLicenseFile>LICENSE</PackageLicenseFile>
         <PackageIcon>icon.png</PackageIcon>
     </PropertyGroup>
 
@@ -11,8 +11,8 @@
         <PrivateAssets>all</PrivateAssets>
         <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       </PackageReference>
-      <PackageReference Include="Microting.eForm" Version="11.0.4" />
-      <PackageReference Include="Microting.eFormApi.BasePn" Version="11.0.5" />
+      <PackageReference Include="Microting.eForm" Version="11.1.0" />
+      <PackageReference Include="Microting.eFormApi.BasePn" Version="11.1.0" />
     </ItemGroup>
 
     <ItemGroup>
@@ -25,5 +25,10 @@
     <ItemGroup>
       <ProjectReference Include="..\..\eform-sdk\eFormCore\Microting.eForm.csproj" />
       <ProjectReference Include="..\..\eFormApi.BasePn\eFormApi.BasePn\eFormApi.BasePn.csproj" />
+    </ItemGroup>
+    <ItemGroup>
+        <None Include="..\LICENSE" Pack="true" PackagePath="\" Visible="false" />
+        <None Include="..\COMMERCIAL-LICENSE.md" Pack="true" PackagePath="\" Visible="false" />
+        <None Include="..\THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="\" Visible="false" />
     </ItemGroup>
 </Project>
